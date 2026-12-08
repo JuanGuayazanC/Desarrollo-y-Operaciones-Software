@@ -15,20 +15,20 @@ Escuela Colombiana de Ingeniería Julio Garavito
 Desarrollo-y-Operaciones-Software/
 ├── Laboratorios/                                                            # Submódulos
 │   ├── Laboratorio-1/                                                       # Lab 1: Git, Git Flow, programación funcional y streams
-│   │   ├── DOSW_Lab1_BJJ/                                                   #   2026-1
+│   │   ├── Lab1-BJJ-DOSW/                                                   #   2026-1
 │   │   └── Lab1-DOSW/                                                       #   2025-2
-│   ├── DOSW-Bootcamp-Laboratorio-02/                                        # Lab 2: SOLID, patrones de diseño, UML, Maven (2026-1)
+│   ├── Bootcamp-Laboratorio-02-DOSW/                                        # Lab 2: SOLID, patrones de diseño, UML, Maven (2026-1)
 │   ├── Laboratorio-2-CVDS-DOSW-01/                                          # Lab 2 (2025-2)
 │   ├── Laboratorio-3/                                                       # Lab 3: TDD, pruebas, Agilismo/Scrum
-│   │   ├── DOSW_Lab3_BrayanJuanEJuanS/                                      #   2026-1
+│   │   ├── Lab3-BrayanJuanEJuanS-DOSW/                                      #   2026-1
 │   │   └── Lab3-DOSW/                                                       #   2025-2
 │   ├── DOSW_Lab5_JuanE_JuanS_BrayanL/                                       # Lab 5: Scrum, Kanban y estimación
 │   └── DOSW_Lab6_BrayanLoaiza_JuanCruz_JuanGuayazan_JuanVillegas_JuanLaverde/  # Lab 7: TDD, cubrimiento y análisis estático
 ├── Parciales/                                                               # Submódulos
 │   ├── Parcial-1/                                                           # Primer corte
-│   │   ├── DOSW_ParcialT1_JuanGuayazan/                                     #   2026-1
+│   │   ├── ParcialT1-JuanGuayazan-DOSW/                                     #   2026-1
 │   │   └── Parcial-Primer-Corte-DOSW/                                      #   2025-2
-│   └── DOSW_ParcialT2_JuanGuayazan/                                         # Segundo corte (2026-1)
+│   └── ParcialT2-JuanGuayazan-DOSW/                                         # Segundo corte (2026-1)
 ├── Talleres/                                                                # Submódulos
 │   └── Taller-de-recuperacion-DOSW/                                        # Caso de estudio API de recetas (semana de receso, 2025-2)
 └── Proyectos/                                                               # Submódulos — proyecto del curso, carpeta = "Proyecto (Equipo)"

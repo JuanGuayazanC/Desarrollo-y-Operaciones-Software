@@ -1,18 +1,18 @@
-[submodule "Laboratorios/Laboratorio-1/DOSW_Lab1_BJJ"]
-	path = Laboratorios/Laboratorio-1/DOSW_Lab1_BJJ
-	url = https://github.com/JuanGuayazanC/DOSW_Lab1_BJJ.git
+[submodule "Laboratorios/Laboratorio-1/Lab1-BJJ-DOSW"]
+	path = Laboratorios/Laboratorio-1/Lab1-BJJ-DOSW
+	url = https://github.com/JuanGuayazanC/Lab1-BJJ-DOSW.git
 	branch = main
 [submodule "Laboratorios/Laboratorio-1/Lab1-DOSW"]
 	path = Laboratorios/Laboratorio-1/Lab1-DOSW
 	url = https://github.com/JuanGuayazanC/Lab1-DOSW.git
 	branch = main
-[submodule "Laboratorios/DOSW-Bootcamp-Laboratorio-02"]
-	path = Laboratorios/DOSW-Bootcamp-Laboratorio-02
-	url = https://github.com/JuanGuayazanC/DOSW-Bootcamp-Laboratorio-02.git
+[submodule "Laboratorios/Bootcamp-Laboratorio-02-DOSW"]
+	path = Laboratorios/Bootcamp-Laboratorio-02-DOSW
+	url = https://github.com/JuanGuayazanC/Bootcamp-Laboratorio-02-DOSW.git
 	branch = main
-[submodule "Laboratorios/Laboratorio-3/DOSW_Lab3_BrayanJuanEJuanS"]
-	path = Laboratorios/Laboratorio-3/DOSW_Lab3_BrayanJuanEJuanS
-	url = https://github.com/JuanGuayazanC/DOSW_Lab3_BrayanJuanEJuanS.git
+[submodule "Laboratorios/Laboratorio-3/Lab3-BrayanJuanEJuanS-DOSW"]
+	path = Laboratorios/Laboratorio-3/Lab3-BrayanJuanEJuanS-DOSW
+	url = https://github.com/JuanGuayazanC/Lab3-BrayanJuanEJuanS-DOSW.git
 	branch = main
 [submodule "Laboratorios/Laboratorio-3/Lab3-DOSW"]
 	path = Laboratorios/Laboratorio-3/Lab3-DOSW
@@ -30,9 +30,9 @@
 	path = Laboratorios/Laboratorio-2-CVDS-DOSW-01
 	url = https://github.com/AlejandroHenao2572/Laboratorio-2-CVDS-DOSW-01.git
 	branch = main
-[submodule "Parciales/DOSW_ParcialT2_JuanGuayazan"]
-	path = Parciales/DOSW_ParcialT2_JuanGuayazan
-	url = https://github.com/JuanGuayazanC/DOSW_ParcialT2_JuanGuayazan.git
+[submodule "Parciales/ParcialT2-JuanGuayazan-DOSW"]
+	path = Parciales/ParcialT2-JuanGuayazan-DOSW
+	url = https://github.com/JuanGuayazanC/ParcialT2-JuanGuayazan-DOSW.git
 	branch = main
 [submodule "Proyectos/DOSW2025/wise"]
 	path = Proyectos/DOSW2025/wise
@@ -42,9 +42,9 @@
 	path = Talleres/Taller-de-recuperacion-DOSW
 	url = https://github.com/JuanGuayazanC/Taller-de-recuperacion-DOSW.git
 	branch = main
-[submodule "Parciales/Parcial-1/DOSW_ParcialT1_JuanGuayazan"]
-	path = Parciales/Parcial-1/DOSW_ParcialT1_JuanGuayazan
-	url = https://github.com/JuanGuayazanC/DOSW_ParcialT1_JuanGuayazan.git
+[submodule "Parciales/Parcial-1/ParcialT1-JuanGuayazan-DOSW"]
+	path = Parciales/Parcial-1/ParcialT1-JuanGuayazan-DOSW
+	url = https://github.com/JuanGuayazanC/ParcialT1-JuanGuayazan-DOSW.git
 	branch = main
 [submodule "Parciales/Parcial-1/Parcial-Primer-Corte-DOSW"]
 	path = Parciales/Parcial-1/Parcial-Primer-Corte-DOSW
